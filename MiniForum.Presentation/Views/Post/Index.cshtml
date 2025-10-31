@@ -1,0 +1,58 @@
+﻿@using Microsoft.AspNetCore.Http
+@inject IHttpContextAccessor HttpContextAccessor
+@model IEnumerable<MiniForum.Infrastructure.Entities.Post>
+
+@{
+    Layout = "_Layout";
+    var role = HttpContextAccessor.HttpContext!.Session.GetString("Role");
+    var username = HttpContextAccessor.HttpContext!.Session.GetString("Username");
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h2 class="fw-bold text-primary">All Posts</h2>
+
+    @if (username != null)
+    {
+        <a asp-action="Create" class="btn btn-success rounded-3 shadow-sm">
+            ➕ Create Post
+        </a>
+    }
+    else
+    {
+        <span class="text-muted fst-italic">Login to create a post</span>
+    }
+</div>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">No posts yet. Be the first to create one!</div>
+}
+else
+{
+    <table class="table table-hover align-middle shadow-sm bg-white rounded-3">
+        <thead class="table-primary">
+            <tr>
+                <th>Title</th>
+                <th>Content</th>
+                <th style="width: 200px;">Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var post in Model)
+            {
+                <tr>
+                    <td class="fw-semibold">@post.Title</td>
+                    <td>@post.Content</td>
+                    <td>
+                        <a asp-action="Details" asp-route-id="@post.Id" class="btn btn-outline-primary btn-sm rounded-3">View</a>
+
+                        @if (role == "Moderator")
+                        {
+                            <a asp-action="Delete" asp-route-id="@post.Id" class="btn btn-danger btn-sm rounded-3 ms-2">Delete</a>
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

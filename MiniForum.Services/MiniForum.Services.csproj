@@ -1,6 +1,69 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <ItemGroup>
+    <Compile Include="obj\Debug\net9.0\.NETCoreApp,Version=v9.0.AssemblyAttributes.cs" />
+    <Compile Include="obj\Debug\net9.0\MiniForum.Service.AssemblyInfo.cs" />
+    <Compile Include="obj\Debug\net9.0\MiniForum.Service.GlobalUsings.g.cs" />
+    <Compile Include="obj\Debug\net9.0\MiniForum.Services.AssemblyInfo.cs" />
+    <Compile Include="obj\Debug\net9.0\MiniForum.Services.GlobalUsings.g.cs" />
+    <Compile Include="obj\Release\net9.0\.NETCoreApp,Version=v9.0.AssemblyAttributes.cs" />
+    <Compile Include="obj\Release\net9.0\MiniForum.Service.AssemblyInfo.cs" />
+    <Compile Include="obj\Release\net9.0\MiniForum.Service.GlobalUsings.g.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="bin\Debug\net9.0\MiniForum.Service.deps.json" />
+    <Content Include="bin\Debug\net9.0\MiniForum.Services.deps.json" />
+    <Content Include="bin\Debug\net9.0\MiniForum.Services.runtimeconfig.json" />
+    <Content Include="obj\Debug\net9.0\MiniForum.Service.csproj.FileListAbsolute.txt" />
+    <Content Include="obj\Debug\net9.0\MiniForum.Services.csproj.FileListAbsolute.txt" />
+    <Content Include="obj\MiniForum.Service.csproj.nuget.dgspec.json" />
+    <Content Include="obj\MiniForum.Services.csproj.nuget.dgspec.json" />
+    <Content Include="obj\project.assets.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="bin\Debug\net9.0\MiniForum.Infrastructure.dll" />
+    <None Include="bin\Debug\net9.0\MiniForum.Infrastructure.pdb" />
+    <None Include="bin\Debug\net9.0\MiniForum.Service.dll" />
+    <None Include="bin\Debug\net9.0\MiniForum.Service.pdb" />
+    <None Include="bin\Debug\net9.0\MiniForum.Services.dll" />
+    <None Include="bin\Debug\net9.0\MiniForum.Services.pdb" />
+    <None Include="obj\Debug\net9.0\MiniForu.6D6E30AF.Up2Date" />
+    <None Include="obj\Debug\net9.0\MiniForu.E65F8BE5.Up2Date" />
+    <None Include="obj\Debug\net9.0\MiniForum.Service.AssemblyInfoInputs.cache" />
+    <None Include="obj\Debug\net9.0\MiniForum.Service.assets.cache" />
+    <None Include="obj\Debug\net9.0\MiniForum.Service.csproj.AssemblyReference.cache" />
+    <None Include="obj\Debug\net9.0\MiniForum.Service.csproj.BuildWithSkipAnalyzers" />
+    <None Include="obj\Debug\net9.0\MiniForum.Service.csproj.CoreCompileInputs.cache" />
+    <None Include="obj\Debug\net9.0\MiniForum.Service.dll" />
+    <None Include="obj\Debug\net9.0\MiniForum.Service.GeneratedMSBuildEditorConfig.editorconfig" />
+    <None Include="obj\Debug\net9.0\MiniForum.Service.pdb" />
+    <None Include="obj\Debug\net9.0\MiniForum.Services.AssemblyInfoInputs.cache" />
+    <None Include="obj\Debug\net9.0\MiniForum.Services.assets.cache" />
+    <None Include="obj\Debug\net9.0\MiniForum.Services.csproj.AssemblyReference.cache" />
+    <None Include="obj\Debug\net9.0\MiniForum.Services.csproj.BuildWithSkipAnalyzers" />
+    <None Include="obj\Debug\net9.0\MiniForum.Services.csproj.CoreCompileInputs.cache" />
+    <None Include="obj\Debug\net9.0\MiniForum.Services.dll" />
+    <None Include="obj\Debug\net9.0\MiniForum.Services.GeneratedMSBuildEditorConfig.editorconfig" />
+    <None Include="obj\Debug\net9.0\MiniForum.Services.genruntimeconfig.cache" />
+    <None Include="obj\Debug\net9.0\MiniForum.Services.pdb" />
+    <None Include="obj\Debug\net9.0\refint\MiniForum.Service.dll" />
+    <None Include="obj\Debug\net9.0\refint\MiniForum.Services.dll" />
+    <None Include="obj\Debug\net9.0\ref\MiniForum.Service.dll" />
+    <None Include="obj\Debug\net9.0\ref\MiniForum.Services.dll" />
+    <None Include="obj\MiniForum.Service.csproj.nuget.g.props" />
+    <None Include="obj\MiniForum.Service.csproj.nuget.g.targets" />
+    <None Include="obj\MiniForum.Services.csproj.nuget.g.props" />
+    <None Include="obj\MiniForum.Services.csproj.nuget.g.targets" />
+    <None Include="obj\project.nuget.cache" />
+    <None Include="obj\Release\net9.0\MiniForum.Service.AssemblyInfoInputs.cache" />
+    <None Include="obj\Release\net9.0\MiniForum.Service.assets.cache" />
+    <None Include="obj\Release\net9.0\MiniForum.Service.csproj.AssemblyReference.cache" />
+    <None Include="obj\Release\net9.0\MiniForum.Service.GeneratedMSBuildEditorConfig.editorconfig" />
+  </ItemGroup>
+
+  <ItemGroup>
     <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.10" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.10">
       <PrivateAssets>all</PrivateAssets>
@@ -15,6 +78,12 @@
 
   <ItemGroup>
     <ProjectReference Include="..\MiniForum.Infrastructure\MiniForum.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="bin\Release\net9.0\" />
+    <Folder Include="obj\Release\net9.0\refint\" />
+    <Folder Include="obj\Release\net9.0\ref\" />
   </ItemGroup>
 
   <PropertyGroup>
